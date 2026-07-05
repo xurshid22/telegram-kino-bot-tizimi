@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Kino Bot Tizimi",
+  "description": "Professional va asinxron Telegram Kino Bot yaratish, boshqarish va simulyatsiya qilish uchun to'liq boshqaruv paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

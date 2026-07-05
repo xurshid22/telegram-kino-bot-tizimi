@@ -1,0 +1,32 @@
+# Python Virtual Environments
+venv/
+.venv/
+env/
+
+# Python Cache & Compiled Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# IDEs & System Files
+.idea/
+.vscode/
+.aiostudio/
+.agents/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
